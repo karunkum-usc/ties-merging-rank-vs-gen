@@ -1,0 +1,3206 @@
+{
+ "finetuned": {
+  "test": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.94075,
+     "gen_exact": 0.94075,
+     "gen_nearest": 0.94075,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.9798657718120806,
+     "gen_exact": 0.9776286353467561,
+     "gen_nearest": 0.9776286353467561,
+     "valid_rate": 0.9966442953020134,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9966442953020134
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.8201530612244898,
+     "gen_exact": 0.8150510204081632,
+     "gen_nearest": 0.8188775510204082,
+     "valid_rate": 0.9948979591836735,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9948979591836735
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.831973898858075,
+     "gen_exact": 0.8259923871669386,
+     "gen_nearest": 0.8303425774877651,
+     "valid_rate": 0.9929309407286568,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9929309407286568
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.9553933495539335,
+     "gen_exact": 0.9555555555555556,
+     "gen_nearest": 0.9555555555555556,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9998377939983779
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.6186234817813765,
+     "gen_exact": 0.617004048582996,
+     "gen_nearest": 0.617004048582996,
+     "valid_rate": 0.9991902834008097,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9983805668016195
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.5138888888888888,
+     "gen_exact": 0.5138888888888888,
+     "gen_nearest": 0.5138888888888888,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    }
+   },
+   "average": {
+    "rank_acc": 0.8086640645884066,
+    "gen_exact": 0.8065529337070425,
+    "gen_nearest": 0.8077210366974814,
+    "valid_rate": 0.9976662112307363,
+    "empty_rate": 0.0,
+    "repeat_rate": 0.0,
+    "no_eos_rate": 0.0,
+    "agree_rate": 0.9975273651449059
+   }
+  }
+ },
+ "pretrained": {
+  "test": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.5005,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.523125,
+     "valid_rate": 0.0,
+     "empty_rate": 0.001875,
+     "repeat_rate": 0.00175,
+     "no_eos_rate": 0.11175,
+     "agree_rate": 0.0
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.3579418344519016,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.25615212527964204,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.09731543624161074,
+     "no_eos_rate": 0.6554809843400448,
+     "agree_rate": 0.0
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.5306122448979592,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.514030612244898,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.0
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.48069603045133225,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.47743338771071236,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0478520935290919,
+     "no_eos_rate": 0.20989668297988037,
+     "agree_rate": 0.0
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.7615571776155717,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.37534468775344687,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0038929440389294406,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.00016220600162206002,
+     "agree_rate": 0.0
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5028340080971659,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.49959514170040487,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0032388663967611335,
+     "repeat_rate": 0.1417004048582996,
+     "no_eos_rate": 0.06072874493927125,
+     "agree_rate": 0.0
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.5833333333333334,
+     "gen_exact": 0.0,
+     "gen_nearest": 0.5555555555555556,
+     "valid_rate": 0.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.1111111111111111,
+     "no_eos_rate": 0.16666666666666666,
+     "agree_rate": 0.0
+    }
+   },
+   "average": {
+    "rank_acc": 0.5310678041210377,
+    "gen_exact": 0.0,
+    "gen_nearest": 0.4573195014635228,
+    "valid_rate": 0.0,
+    "empty_rate": 0.0012866872050986535,
+    "repeat_rate": 0.05710414939144476,
+    "no_eos_rate": 0.1720978978467836,
+    "agree_rate": 0.0
+   }
+  }
+ },
+ "average": {
+  "test": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.670875,
+     "gen_exact": 0.09725,
+     "gen_nearest": 0.595625,
+     "valid_rate": 0.132375,
+     "empty_rate": 0.003,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.132125
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.8187919463087249,
+     "gen_exact": 0.6722595078299777,
+     "gen_nearest": 0.7393736017897091,
+     "valid_rate": 0.7796420581655481,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7684563758389261
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.6007653061224489,
+     "gen_exact": 0.461734693877551,
+     "gen_nearest": 0.6058673469387755,
+     "valid_rate": 0.7423469387755102,
+     "empty_rate": 0.002551020408163265,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7155612244897959
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.4921152800435019,
+     "gen_exact": 0.2615551930396955,
+     "gen_nearest": 0.524741707449701,
+     "valid_rate": 0.5057096247960848,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.000543773790103317,
+     "no_eos_rate": 0.000543773790103317,
+     "agree_rate": 0.48722131593257206
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.9477696674776966,
+     "gen_exact": 0.22627737226277372,
+     "gen_nearest": 0.743390105433901,
+     "valid_rate": 0.22822384428223844,
+     "empty_rate": 0.01800486618004866,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.22822384428223844
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5036437246963563,
+     "gen_exact": 0.334412955465587,
+     "gen_nearest": 0.4882591093117409,
+     "valid_rate": 0.6696356275303643,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.631578947368421
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.4722222222222222,
+     "gen_exact": 0.4722222222222222,
+     "gen_nearest": 0.4861111111111111,
+     "valid_rate": 0.9861111111111112,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9861111111111112
+    }
+   },
+   "average": {
+    "rank_acc": 0.643740449552993,
+    "gen_exact": 0.3608159920996868,
+    "gen_nearest": 0.5976239974335626,
+    "valid_rate": 0.5777206006658366,
+    "empty_rate": 0.003365126655458847,
+    "repeat_rate": 7.768197001475957e-05,
+    "no_eos_rate": 7.768197001475957e-05,
+    "agree_rate": 0.5641825455747235
+   }
+  },
+  "lambda": null
+ },
+ "task_arithmetic": {
+  "validation_sweep": {
+   "0.1": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.60875,
+      "gen_exact": 0.003625,
+      "gen_nearest": 0.562375,
+      "valid_rate": 0.004125,
+      "empty_rate": 0.004625,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.004125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.40625,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.40625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.375
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.5885416666666666,
+      "gen_exact": 0.3880208333333333,
+      "gen_nearest": 0.5755208333333334,
+      "valid_rate": 0.6875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6692708333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.40625,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.4375,
+      "valid_rate": 0.1875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.1875
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9410903768752287,
+      "gen_exact": 0.026344676180021953,
+      "gen_nearest": 0.7471642883278449,
+      "valid_rate": 0.026710574460300035,
+      "empty_rate": 0.027808269301134284,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.026710574460300035
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.375,
+      "gen_exact": 0.125,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.40625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.125,
+      "gen_nearest": 0.4375,
+      "valid_rate": 0.3125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.28125
+     }
+    },
+    "average": {
+     "rank_acc": 0.5956617205059851,
+     "gen_exact": 0.15792721564476503,
+     "gen_nearest": 0.5594728745230254,
+     "valid_rate": 0.2901193677800428,
+     "empty_rate": 0.004633324185876327,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.27412234397051904
+    }
+   },
+   "0.2": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.724,
+      "gen_exact": 0.521125,
+      "gen_nearest": 0.684375,
+      "valid_rate": 0.707125,
+      "empty_rate": 0.00275,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.703125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.6875,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.75,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.75
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6458333333333334,
+      "gen_exact": 0.5494791666666666,
+      "gen_nearest": 0.6458333333333334,
+      "valid_rate": 0.8567708333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.828125
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.3125,
+      "gen_nearest": 0.53125,
+      "valid_rate": 0.6875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9465788510793999,
+      "gen_exact": 0.7596048298572997,
+      "gen_nearest": 0.8931577021587999,
+      "valid_rate": 0.7771679473106476,
+      "empty_rate": 0.0010976948408342481,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.7771679473106476
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.1875,
+      "gen_exact": 0.1875,
+      "gen_nearest": 0.21875,
+      "valid_rate": 0.9375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.53125,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.6434160263446762,
+     "gen_exact": 0.5069941423605666,
+     "gen_nearest": 0.6078022907845905,
+     "valid_rate": 0.8165805400919973,
+     "empty_rate": 0.0005496706915477498,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7985239924729497
+    }
+   },
+   "0.3": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.7675,
+      "gen_exact": 0.730125,
+      "gen_nearest": 0.764625,
+      "valid_rate": 0.94,
+      "empty_rate": 0.000375,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.937375
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.96875,
+      "gen_exact": 0.875,
+      "gen_nearest": 0.90625,
+      "valid_rate": 0.90625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7161458333333334,
+      "gen_exact": 0.640625,
+      "gen_nearest": 0.7135416666666666,
+      "valid_rate": 0.890625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8645833333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9480424442005122,
+      "gen_exact": 0.9418221734357849,
+      "gen_nearest": 0.9454811562385657,
+      "valid_rate": 0.9915843395536041,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9915843395536041
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.4375,
+      "gen_exact": 0.40625,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.9375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7223840396476923,
+     "gen_exact": 0.678581739062255,
+     "gen_nearest": 0.7256996889864619,
+     "valid_rate": 0.934422762793372,
+     "empty_rate": 5.3571428571428575e-05,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.912470381840991
+    }
+   },
+   "0.4": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.77925,
+      "gen_exact": 0.775,
+      "gen_nearest": 0.779625,
+      "valid_rate": 0.99225,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9905
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.78125,
+      "gen_nearest": 0.8125,
+      "valid_rate": 0.8125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7395833333333334,
+      "gen_exact": 0.4921875,
+      "gen_nearest": 0.6796875,
+      "valid_rate": 0.6484375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6380208333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.5,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9487742407610684,
+      "gen_exact": 0.9487742407610684,
+      "gen_nearest": 0.9487742407610684,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.46875,
+      "gen_exact": 0.40625,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.9375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7453725105849145,
+     "gen_exact": 0.6469231058230098,
+     "gen_nearest": 0.7234766772515812,
+     "valid_rate": 0.8593839285714286,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8531815476190475
+    }
+   },
+   "0.5": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.77275,
+      "gen_exact": 0.772375,
+      "gen_nearest": 0.7725,
+      "valid_rate": 0.999375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.998125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.8125,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.5625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.5625
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7265625,
+      "gen_exact": 0.17708333333333334,
+      "gen_nearest": 0.5494791666666666,
+      "valid_rate": 0.203125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.20052083333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.1875,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.25,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.25
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9487742407610684,
+      "gen_exact": 0.9487742407610684,
+      "gen_nearest": 0.9487742407610684,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5,
+      "gen_exact": 0.40625,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.75,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.75
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7291909629658669,
+     "gen_exact": 0.521176082013486,
+     "gen_nearest": 0.7038576296325336,
+     "valid_rate": 0.6807142857142858,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6801636904761904
+    }
+   },
+   "0.6": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.75925,
+      "gen_exact": 0.759,
+      "gen_nearest": 0.759,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.99925
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.78125,
+      "gen_exact": 0.28125,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.28125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.28125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7083333333333334,
+      "gen_exact": 0.044270833333333336,
+      "gen_nearest": 0.5052083333333334,
+      "valid_rate": 0.046875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.046875
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.15625,
+      "gen_nearest": 0.8125,
+      "valid_rate": 0.1875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.1875
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9487742407610684,
+      "gen_exact": 0.9487742407610684,
+      "gen_nearest": 0.9487742407610684,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.46875,
+      "gen_exact": 0.25,
+      "gen_nearest": 0.59375,
+      "valid_rate": 0.4375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.4375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7112653677277717,
+     "gen_exact": 0.43779215344205735,
+     "gen_nearest": 0.6732832248706287,
+     "valid_rate": 0.5647321428571429,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.564625
+    }
+   },
+   "0.7": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.740375,
+      "gen_exact": 0.74075,
+      "gen_nearest": 0.74075,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.0625,
+      "gen_nearest": 0.25,
+      "valid_rate": 0.0625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0625
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6927083333333334,
+      "gen_exact": 0.005208333333333333,
+      "gen_nearest": 0.4869791666666667,
+      "valid_rate": 0.005208333333333333,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.005208333333333333
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9484083424807903,
+      "gen_exact": 0.9484083424807903,
+      "gen_nearest": 0.9484083424807903,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.0625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.6884273822591604,
+     "gen_exact": 0.344730953687732,
+     "gen_nearest": 0.6233767870210654,
+     "valid_rate": 0.4516369047619047,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.4515119047619048
+    }
+   },
+   "0.8": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.718,
+      "gen_exact": 0.718125,
+      "gen_nearest": 0.718125,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999875
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.15625,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6510416666666666,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.4817708333333333,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9484083424807903,
+      "gen_exact": 0.9484083424807903,
+      "gen_nearest": 0.9484083424807903,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.6748142870210653,
+     "gen_exact": 0.3228976203543986,
+     "gen_nearest": 0.6060077394020177,
+     "valid_rate": 0.4330357142857143,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.4330178571428571
+    }
+   },
+   "0.9": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.68825,
+      "gen_exact": 0.688375,
+      "gen_nearest": 0.688375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999375
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.15625,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6354166666666666,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.4765625,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9476765459202342,
+      "gen_exact": 0.9476765459202342,
+      "gen_nearest": 0.9476765459202342,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.663763316083843,
+     "gen_exact": 0.3185430779886049,
+     "gen_nearest": 0.6009091494171762,
+     "valid_rate": 0.42857142857142855,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.42848214285714287
+    }
+   },
+   "1.0": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.659875,
+      "gen_exact": 0.659875,
+      "gen_nearest": 0.659875,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.99975
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.375,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.21875,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6145833333333334,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.8125,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9476765459202342,
+      "gen_exact": 0.9476765459202342,
+      "gen_nearest": 0.9476765459202342,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5,
+      "gen_exact": 0.0,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.643340697036224,
+     "gen_exact": 0.3144716494171763,
+     "gen_nearest": 0.600185935131462,
+     "valid_rate": 0.42857142857142855,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.4285357142857143
+    }
+   }
+  },
+  "lambda_by_rank": 0.4,
+  "lambda_by_gen": 0.3,
+  "test": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.78525,
+     "gen_exact": 0.782,
+     "gen_nearest": 0.784,
+     "valid_rate": 0.993125,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.990375
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.9228187919463087,
+     "gen_exact": 0.814317673378076,
+     "gen_nearest": 0.854586129753915,
+     "valid_rate": 0.8568232662192393,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8501118568232662
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.6875,
+     "gen_exact": 0.4502551020408163,
+     "gen_nearest": 0.6415816326530612,
+     "valid_rate": 0.6147959183673469,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6007653061224489
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.7525829255029908,
+     "gen_exact": 0.4551386623164764,
+     "gen_nearest": 0.655247417074497,
+     "valid_rate": 0.5791190864600326,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.5579119086460033
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.9527980535279805,
+     "gen_exact": 0.9527980535279805,
+     "gen_nearest": 0.9527980535279805,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5587044534412956,
+     "gen_exact": 0.5182186234817814,
+     "gen_nearest": 0.5659919028340081,
+     "valid_rate": 0.9117408906882591,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8850202429149797
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.625,
+     "gen_exact": 0.625,
+     "gen_nearest": 0.625,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    }
+   },
+   "average": {
+    "rank_acc": 0.754950603488368,
+    "gen_exact": 0.6568183021064472,
+    "gen_nearest": 0.7256007336919231,
+    "valid_rate": 0.850800594533554,
+    "empty_rate": 0.0,
+    "repeat_rate": 0.0,
+    "no_eos_rate": 0.0,
+    "agree_rate": 0.8405977592152426
+   }
+  },
+  "test_lambda_by_gen": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.771875,
+     "gen_exact": 0.72675,
+     "gen_nearest": 0.761375,
+     "valid_rate": 0.93625,
+     "empty_rate": 0.00025,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.93375
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.930648769574944,
+     "gen_exact": 0.8534675615212528,
+     "gen_nearest": 0.8803131991051454,
+     "valid_rate": 0.8937360178970917,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8881431767337807
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.673469387755102,
+     "gen_exact": 0.5918367346938775,
+     "gen_nearest": 0.6670918367346939,
+     "valid_rate": 0.8673469387755102,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8367346938775511
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.7047308319738989,
+     "gen_exact": 0.6726481783578031,
+     "gen_nearest": 0.7085372485046221,
+     "valid_rate": 0.9265905383360522,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.879825992387167
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.9523114355231144,
+     "gen_exact": 0.9442011354420113,
+     "gen_nearest": 0.9498783454987835,
+     "valid_rate": 0.9888077858880778,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9888077858880778
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5206477732793522,
+     "gen_exact": 0.5157894736842106,
+     "gen_nearest": 0.5352226720647774,
+     "valid_rate": 0.9546558704453442,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9149797570850202
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.5833333333333334,
+     "gen_exact": 0.5833333333333334,
+     "gen_nearest": 0.5833333333333334,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    }
+   },
+   "average": {
+    "rank_acc": 0.7338595044913919,
+    "gen_exact": 0.6982894881474984,
+    "gen_nearest": 0.7265359478916221,
+    "valid_rate": 0.9381981644774394,
+    "empty_rate": 3.571428571428572e-05,
+    "repeat_rate": 0.0,
+    "no_eos_rate": 0.0,
+    "agree_rate": 0.9203202008530853
+   }
+  }
+ },
+ "ties": {
+  "validation_sweep": {
+   "0.8": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.771875,
+      "gen_exact": 0.5405,
+      "gen_nearest": 0.7185,
+      "valid_rate": 0.663875,
+      "empty_rate": 0.000375,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.66175
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.90625,
+      "gen_exact": 0.78125,
+      "gen_nearest": 0.84375,
+      "valid_rate": 0.8125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.6979166666666666,
+      "gen_exact": 0.6145833333333334,
+      "gen_nearest": 0.7057291666666666,
+      "valid_rate": 0.8489583333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8359375
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.46875,
+      "gen_exact": 0.15625,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.3125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.28125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9271862422246615,
+      "gen_exact": 0.7189901207464325,
+      "gen_nearest": 0.8781558726673985,
+      "valid_rate": 0.743505305525064,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.7427735089645079
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.4375,
+      "gen_exact": 0.15625,
+      "gen_nearest": 0.40625,
+      "valid_rate": 0.625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.40625,
+      "gen_nearest": 0.5,
+      "valid_rate": 0.6875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6875
+     }
+    },
+    "average": {
+     "rank_acc": 0.6906397012701897,
+     "gen_exact": 0.48201049343996655,
+     "gen_nearest": 0.6458764341905807,
+     "valid_rate": 0.6705483769797711,
+     "empty_rate": 5.3571428571428575e-05,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6281015727092154
+    }
+   },
+   "0.9": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.795375,
+      "gen_exact": 0.676875,
+      "gen_nearest": 0.775375,
+      "valid_rate": 0.8255,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.82325
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.96875,
+      "gen_exact": 0.84375,
+      "gen_nearest": 0.875,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7083333333333334,
+      "gen_exact": 0.6015625,
+      "gen_nearest": 0.7083333333333334,
+      "valid_rate": 0.8255208333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8177083333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.34375,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.5,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.46875
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9257226491035492,
+      "gen_exact": 0.7980241492864983,
+      "gen_nearest": 0.8913282107574094,
+      "valid_rate": 0.8364434687156971,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8357116721551409
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.46875,
+      "gen_exact": 0.25,
+      "gen_nearest": 0.40625,
+      "valid_rate": 0.6875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.4375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.46875,
+      "gen_nearest": 0.59375,
+      "valid_rate": 0.75,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.75
+     }
+    },
+    "average": {
+     "rank_acc": 0.7220615689195545,
+     "gen_exact": 0.5689588070409284,
+     "gen_nearest": 0.6964337920129633,
+     "valid_rate": 0.7571377574355758,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7154171436412106
+    }
+   },
+   "1.0": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.81125,
+      "gen_exact": 0.749,
+      "gen_nearest": 0.8055,
+      "valid_rate": 0.898875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8975
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.96875,
+      "gen_exact": 0.875,
+      "gen_nearest": 0.9375,
+      "valid_rate": 0.90625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.5885416666666666,
+      "gen_nearest": 0.7005208333333334,
+      "valid_rate": 0.7994791666666666,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.796875
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.6875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.65625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9195023783388218,
+      "gen_exact": 0.8481522136845957,
+      "gen_nearest": 0.9034028540065862,
+      "valid_rate": 0.8993779729235273,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.897914379802415
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5,
+      "gen_exact": 0.28125,
+      "gen_nearest": 0.4375,
+      "valid_rate": 0.75,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.4375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     }
+    },
+    "average": {
+     "rank_acc": 0.729393196905546,
+     "gen_exact": 0.6113491257644661,
+     "gen_nearest": 0.7102748124771313,
+     "valid_rate": 0.8309260199414562,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7810413399717735
+    }
+   },
+   "1.1": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.822,
+      "gen_exact": 0.78925,
+      "gen_nearest": 0.822375,
+      "valid_rate": 0.94125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.93925
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.96875,
+      "gen_exact": 0.84375,
+      "gen_nearest": 0.90625,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7447916666666666,
+      "gen_exact": 0.5911458333333334,
+      "gen_nearest": 0.734375,
+      "valid_rate": 0.7552083333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.7473958333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.5,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.71875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.71875
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9143798024149287,
+      "gen_exact": 0.8726673984632273,
+      "gen_nearest": 0.9077936333699231,
+      "valid_rate": 0.9366995975118917,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9356019026710575
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.5,
+      "valid_rate": 0.8125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.40625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.90625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     }
+    },
+    "average": {
+     "rank_acc": 0.7473102098687994,
+     "gen_exact": 0.65222331882808,
+     "gen_nearest": 0.7449348047671319,
+     "valid_rate": 0.8493797044064608,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7897853908577701
+    }
+   },
+   "1.2": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.8355,
+      "gen_exact": 0.813625,
+      "gen_nearest": 0.835375,
+      "valid_rate": 0.96225,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.960625
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.84375,
+      "gen_nearest": 0.90625,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7682291666666666,
+      "gen_exact": 0.5494791666666666,
+      "gen_nearest": 0.7265625,
+      "valid_rate": 0.6822916666666666,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6770833333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.46875,
+      "gen_nearest": 0.8125,
+      "valid_rate": 0.5625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.5625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.9103549213318698,
+      "gen_exact": 0.8829125503110136,
+      "gen_nearest": 0.9048664471276985,
+      "valid_rate": 0.9582875960482986,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9568240029271863
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.4375,
+      "gen_nearest": 0.5,
+      "valid_rate": 0.9375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9375
+     }
+    },
+    "average": {
+     "rank_acc": 0.7520120125712195,
+     "gen_exact": 0.65568095956824,
+     "gen_nearest": 0.7541862781610998,
+     "valid_rate": 0.8539756089592807,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8081474766086457
+    }
+   },
+   "1.3": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.846,
+      "gen_exact": 0.836,
+      "gen_nearest": 0.847875,
+      "valid_rate": 0.97925,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.97725
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.84375,
+      "gen_nearest": 0.90625,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7604166666666666,
+      "gen_exact": 0.4973958333333333,
+      "gen_nearest": 0.7005208333333334,
+      "valid_rate": 0.6041666666666666,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.6015625
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.78125,
+      "valid_rate": 0.4375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.4375
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.907427735089645,
+      "gen_exact": 0.8953530918404683,
+      "gen_nearest": 0.907427735089645,
+      "valid_rate": 0.9769484083424808,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9740212221002561
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.5,
+      "gen_nearest": 0.53125,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.84375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     }
+    },
+    "average": {
+     "rank_acc": 0.7564420573937588,
+     "gen_exact": 0.6487498464534003,
+     "gen_nearest": 0.7526176526318541,
+     "valid_rate": 0.834516439287021,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8111191031571794
+    }
+   },
+   "1.4": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.853,
+      "gen_exact": 0.848,
+      "gen_nearest": 0.853625,
+      "valid_rate": 0.988625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.987625
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.8125,
+      "gen_nearest": 0.875,
+      "valid_rate": 0.84375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.84375
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7604166666666666,
+      "gen_exact": 0.4296875,
+      "gen_nearest": 0.6588541666666666,
+      "valid_rate": 0.5260416666666666,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.5260416666666666
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.25,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.28125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.28125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.90267105744603,
+      "gen_exact": 0.8968166849615807,
+      "gen_nearest": 0.9037687522868643,
+      "valid_rate": 0.9860958653494328,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9846322722283205
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.46875,
+      "gen_nearest": 0.5,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.90625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     }
+    },
+    "average": {
+     "rank_acc": 0.7522982463018139,
+     "gen_exact": 0.6097505978516544,
+     "gen_nearest": 0.7291068455647901,
+     "valid_rate": 0.7992160760022998,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7854712769849981
+    }
+   },
+   "1.5": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.857,
+      "gen_exact": 0.853125,
+      "gen_nearest": 0.8565,
+      "valid_rate": 0.992875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9915
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.84375,
+      "gen_nearest": 0.84375,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7552083333333334,
+      "gen_exact": 0.3541666666666667,
+      "gen_nearest": 0.6328125,
+      "valid_rate": 0.4244791666666667,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.4244791666666667
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.125,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8920600073179656,
+      "gen_exact": 0.893523600439078,
+      "gen_nearest": 0.8971825832418587,
+      "valid_rate": 0.9945115257958288,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.991218441273326
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5,
+      "gen_exact": 0.46875,
+      "gen_nearest": 0.5,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7506097629501856,
+     "gen_exact": 0.5902950381579635,
+     "gen_nearest": 0.7248564404631227,
+     "valid_rate": 0.7686593846374993,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7679925154199989
+    }
+   },
+   "1.6": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.859125,
+      "gen_exact": 0.8585,
+      "gen_nearest": 0.8605,
+      "valid_rate": 0.996125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.994625
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.8125,
+      "gen_nearest": 0.8125,
+      "valid_rate": 0.84375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.84375
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7526041666666666,
+      "gen_exact": 0.2786458333333333,
+      "gen_nearest": 0.59375,
+      "valid_rate": 0.3307291666666667,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.3307291666666667
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.125,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8858397365532382,
+      "gen_exact": 0.8862056348335163,
+      "gen_nearest": 0.8887669227954629,
+      "valid_rate": 0.9963410171972191,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9937797292352726
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.5,
+      "gen_nearest": 0.53125,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7496527004599864,
+     "gen_exact": 0.574764495452407,
+     "gen_nearest": 0.7141809889707804,
+     "valid_rate": 0.7515278834091266,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7509476994145627
+    }
+   },
+   "1.7": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.861125,
+      "gen_exact": 0.8605,
+      "gen_nearest": 0.8615,
+      "valid_rate": 0.9985,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.997875
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.9375,
+      "gen_exact": 0.75,
+      "gen_nearest": 0.78125,
+      "valid_rate": 0.78125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.78125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7473958333333334,
+      "gen_exact": 0.21614583333333334,
+      "gen_nearest": 0.5546875,
+      "valid_rate": 0.2526041666666667,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.2526041666666667
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.09375,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.09375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.09375
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8766922795462861,
+      "gen_exact": 0.8770581778265643,
+      "gen_nearest": 0.8796194657885108,
+      "valid_rate": 0.9963410171972191,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9945115257958288
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.53125,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9375
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7478875875542313,
+     "gen_exact": 0.5558862873085568,
+     "gen_nearest": 0.6985081379697873,
+     "valid_rate": 0.7273135976948408,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7224986703517852
+    }
+   },
+   "1.8": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.8615,
+      "gen_exact": 0.86125,
+      "gen_nearest": 0.861875,
+      "valid_rate": 0.99875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.99775
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.90625,
+      "gen_exact": 0.75,
+      "gen_nearest": 0.78125,
+      "valid_rate": 0.75,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.75
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7526041666666666,
+      "gen_exact": 0.16666666666666666,
+      "gen_nearest": 0.5260416666666666,
+      "valid_rate": 0.19270833333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.19270833333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.75,
+      "gen_exact": 0.0625,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.0625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8682766190998902,
+      "gen_exact": 0.8675448225393341,
+      "gen_nearest": 0.8697402122210025,
+      "valid_rate": 0.9974387120380535,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9967069154774972
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.5625,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     }
+    },
+    "average": {
+     "rank_acc": 0.7564115408237938,
+     "gen_exact": 0.543101641315143,
+     "gen_nearest": 0.6930581255553813,
+     "valid_rate": 0.7055567207673409,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.70530932125869
+    }
+   },
+   "1.9": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.859875,
+      "gen_exact": 0.859625,
+      "gen_nearest": 0.86025,
+      "valid_rate": 0.998875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.99825
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.90625,
+      "gen_exact": 0.65625,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.65625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.65625
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.75,
+      "gen_exact": 0.1171875,
+      "gen_nearest": 0.5026041666666666,
+      "valid_rate": 0.1328125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.1328125
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.78125,
+      "gen_exact": 0.0625,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.0625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0625
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8554701792901573,
+      "gen_exact": 0.8551042810098792,
+      "gen_nearest": 0.8569337724112697,
+      "valid_rate": 0.9978046103183315,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9967069154774972
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.59375,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     }
+    },
+    "average": {
+     "rank_acc": 0.7629064541843081,
+     "gen_exact": 0.5250952544299827,
+     "gen_nearest": 0.683183991296848,
+     "valid_rate": 0.6836774443311902,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6834313450682139
+    }
+   },
+   "2.0": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.8565,
+      "gen_exact": 0.856125,
+      "gen_nearest": 0.85675,
+      "valid_rate": 0.999125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.998375
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.84375,
+      "gen_exact": 0.46875,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.46875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.46875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7447916666666666,
+      "gen_exact": 0.0703125,
+      "gen_nearest": 0.4765625,
+      "valid_rate": 0.08333333333333333,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.08333333333333333
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.75,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8441273326015367,
+      "gen_exact": 0.8437614343212587,
+      "gen_nearest": 0.845225027442371,
+      "valid_rate": 0.9981705085986096,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.995609220636663
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.875
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.5625,
+      "gen_nearest": 0.5625,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9375
+     }
+    },
+    "average": {
+     "rank_acc": 0.7600598570383148,
+     "gen_exact": 0.4850284191887512,
+     "gen_nearest": 0.6549696467774816,
+     "valid_rate": 0.6320541202759918,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6271167934242852
+    }
+   },
+   "2.1": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.852125,
+      "gen_exact": 0.851875,
+      "gen_nearest": 0.852375,
+      "valid_rate": 0.999375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.78125,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.46875,
+      "valid_rate": 0.375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.375
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7395833333333334,
+      "gen_exact": 0.036458333333333336,
+      "gen_nearest": 0.4661458333333333,
+      "valid_rate": 0.0390625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0390625
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.75,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8309549945115258,
+      "gen_exact": 0.8309549945115258,
+      "gen_nearest": 0.8324185876326381,
+      "valid_rate": 0.9985364068788877,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9974387120380535
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.8125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8125
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 0.96875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.96875
+     }
+    },
+    "average": {
+     "rank_acc": 0.7478804754064085,
+     "gen_exact": 0.46436261826355135,
+     "gen_nearest": 0.6465627744237102,
+     "valid_rate": 0.6034962724112697,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6033037445768648
+    }
+   },
+   "2.2": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.844875,
+      "gen_exact": 0.845,
+      "gen_nearest": 0.8455,
+      "valid_rate": 0.999375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.998625
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.75,
+      "gen_exact": 0.3125,
+      "gen_nearest": 0.40625,
+      "valid_rate": 0.3125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.3125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7447916666666666,
+      "gen_exact": 0.018229166666666668,
+      "gen_nearest": 0.4609375,
+      "valid_rate": 0.020833333333333332,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.020833333333333332
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.75,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8159531650201244,
+      "gen_exact": 0.8163190633004025,
+      "gen_nearest": 0.8181485547017929,
+      "valid_rate": 0.9981705085986096,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.00036589828027808267,
+      "no_eos_rate": 0.00036589828027808267,
+      "agree_rate": 0.9963410171972191
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.53125,
+      "gen_nearest": 0.65625,
+      "valid_rate": 0.8125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.8125
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7409814045266845,
+     "gen_exact": 0.45422117570958126,
+     "gen_nearest": 0.6427980078145418,
+     "valid_rate": 0.5963755488474204,
+     "empty_rate": 0.0,
+     "repeat_rate": 5.227118289686895e-05,
+     "no_eos_rate": 5.227118289686895e-05,
+     "agree_rate": 0.5960070500757932
+    }
+   },
+   "2.3": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.8385,
+      "gen_exact": 0.83825,
+      "gen_nearest": 0.83875,
+      "valid_rate": 0.9995,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999125
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.15625,
+      "gen_nearest": 0.28125,
+      "valid_rate": 0.1875,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.1875
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7369791666666666,
+      "gen_exact": 0.013020833333333334,
+      "gen_nearest": 0.4505208333333333,
+      "valid_rate": 0.013020833333333334,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.013020833333333334
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.71875,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.8082693011342846,
+      "gen_exact": 0.8071716062934504,
+      "gen_nearest": 0.8090010976948409,
+      "valid_rate": 0.9981705085986096,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0007317965605561653,
+      "no_eos_rate": 0.0007317965605561653,
+      "agree_rate": 0.9970728137577753
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.65625,
+      "gen_exact": 0.5,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.78125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.78125
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.59375,
+      "gen_exact": 0.59375,
+      "gen_nearest": 0.59375,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7199997811144216,
+     "gen_exact": 0.41995606280382625,
+     "gen_nearest": 0.6167174187183105,
+     "valid_rate": 0.5729559059902776,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0001045423657937379,
+     "no_eos_rate": 0.0001045423657937379,
+     "agree_rate": 0.5727455210130155
+    }
+   },
+   "2.4": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.828625,
+      "gen_exact": 0.828625,
+      "gen_nearest": 0.828875,
+      "valid_rate": 0.999625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999375
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.125,
+      "gen_nearest": 0.25,
+      "valid_rate": 0.125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.125
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7421875,
+      "gen_exact": 0.0078125,
+      "gen_nearest": 0.4505208333333333,
+      "valid_rate": 0.0078125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0078125
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.75,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.7936333699231614,
+      "gen_exact": 0.7932674716428832,
+      "gen_nearest": 0.7947310647639956,
+      "valid_rate": 0.9985364068788877,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.00036589828027808267,
+      "no_eos_rate": 0.00036589828027808267,
+      "agree_rate": 0.9967069154774972
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.625,
+      "valid_rate": 0.5625,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.5625
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7217065528461658,
+     "gen_exact": 0.39799356737755476,
+     "gen_nearest": 0.6177324140139041,
+     "valid_rate": 0.5321034152684125,
+     "empty_rate": 0.0,
+     "repeat_rate": 5.227118289686895e-05,
+     "no_eos_rate": 5.227118289686895e-05,
+     "agree_rate": 0.5318063450682139
+    }
+   },
+   "2.5": {
+    "per_task": {
+     "paws": {
+      "n": 8000,
+      "rank_acc": 0.817,
+      "gen_exact": 0.817125,
+      "gen_nearest": 0.817375,
+      "valid_rate": 0.99975,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.999375
+     },
+     "qasc": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.09375,
+      "gen_nearest": 0.21875,
+      "valid_rate": 0.09375,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.09375
+     },
+     "quartz": {
+      "n": 384,
+      "rank_acc": 0.7317708333333334,
+      "gen_exact": 0.0026041666666666665,
+      "gen_nearest": 0.453125,
+      "valid_rate": 0.0026041666666666665,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.0026041666666666665
+     },
+     "story_cloze": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.03125,
+      "gen_nearest": 0.71875,
+      "valid_rate": 0.03125,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.03125
+     },
+     "wiki_qa": {
+      "n": 2733,
+      "rank_acc": 0.7782656421514819,
+      "gen_exact": 0.7771679473106476,
+      "gen_nearest": 0.7789974387120381,
+      "valid_rate": 0.9981705085986096,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.00036589828027808267,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.9974387120380535
+     },
+     "winogrande": {
+      "n": 32,
+      "rank_acc": 0.6875,
+      "gen_exact": 0.375,
+      "gen_nearest": 0.6875,
+      "valid_rate": 0.5,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 0.5
+     },
+     "wsc": {
+      "n": 32,
+      "rank_acc": 0.625,
+      "gen_exact": 0.625,
+      "gen_nearest": 0.625,
+      "valid_rate": 1.0,
+      "empty_rate": 0.0,
+      "repeat_rate": 0.0,
+      "no_eos_rate": 0.0,
+      "agree_rate": 1.0
+     }
+    },
+    "average": {
+     "rank_acc": 0.7163623536406879,
+     "gen_exact": 0.388842444853902,
+     "gen_nearest": 0.6142139198160054,
+     "valid_rate": 0.5179320964664681,
+     "empty_rate": 0.0,
+     "repeat_rate": 5.227118289686895e-05,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.517773982672103
+    }
+   }
+  },
+  "lambda_by_rank": 1.9,
+  "lambda_by_gen": 1.2,
+  "test": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.866625,
+     "gen_exact": 0.866125,
+     "gen_nearest": 0.867,
+     "valid_rate": 0.99875,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.99825
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.8926174496644296,
+     "gen_exact": 0.6353467561521253,
+     "gen_nearest": 0.6901565995525727,
+     "valid_rate": 0.6711409395973155,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6677852348993288
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.7193877551020408,
+     "gen_exact": 0.08418367346938775,
+     "gen_nearest": 0.5191326530612245,
+     "valid_rate": 0.10204081632653061,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.10076530612244898
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.7835780315388798,
+     "gen_exact": 0.07449700924415444,
+     "gen_nearest": 0.5029907558455683,
+     "valid_rate": 0.089178901576944,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.089178901576944
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.8546634225466342,
+     "gen_exact": 0.8551500405515005,
+     "gen_nearest": 0.8559610705596107,
+     "valid_rate": 0.9990267639902677,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.00016220600162206002,
+     "no_eos_rate": 0.00016220600162206002,
+     "agree_rate": 0.9977291159772912
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5967611336032389,
+     "gen_exact": 0.5578947368421052,
+     "gen_nearest": 0.5902834008097166,
+     "valid_rate": 0.9392712550607287,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0008097165991902834,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9376518218623482
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.6527777777777778,
+     "gen_exact": 0.6527777777777778,
+     "gen_nearest": 0.6527777777777778,
+     "valid_rate": 1.0,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 1.0
+    }
+   },
+   "average": {
+    "rank_acc": 0.7666300814618572,
+    "gen_exact": 0.532282142005293,
+    "gen_nearest": 0.6683288939437816,
+    "valid_rate": 0.6856298109359695,
+    "empty_rate": 0.0,
+    "repeat_rate": 0.00013884608583033476,
+    "no_eos_rate": 2.3172285946008575e-05,
+    "agree_rate": 0.6844800543483373
+   }
+  },
+  "test_lambda_by_gen": {
+   "per_task": {
+    "paws": {
+     "n": 8000,
+     "rank_acc": 0.840125,
+     "gen_exact": 0.8185,
+     "gen_nearest": 0.84175,
+     "valid_rate": 0.961625,
+     "empty_rate": 0.00025,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9595
+    },
+    "qasc": {
+     "n": 894,
+     "rank_acc": 0.9362416107382551,
+     "gen_exact": 0.843400447427293,
+     "gen_nearest": 0.87248322147651,
+     "valid_rate": 0.8903803131991052,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.8859060402684564
+    },
+    "quartz": {
+     "n": 784,
+     "rank_acc": 0.7283163265306123,
+     "gen_exact": 0.49744897959183676,
+     "gen_nearest": 0.6619897959183674,
+     "valid_rate": 0.6658163265306123,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.6607142857142857
+    },
+    "story_cloze": {
+     "n": 1839,
+     "rank_acc": 0.734094616639478,
+     "gen_exact": 0.4301250679717238,
+     "gen_nearest": 0.634584013050571,
+     "valid_rate": 0.566068515497553,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.5633496465470365
+    },
+    "wiki_qa": {
+     "n": 6165,
+     "rank_acc": 0.8999188969991889,
+     "gen_exact": 0.8738037307380373,
+     "gen_nearest": 0.8963503649635036,
+     "valid_rate": 0.959448499594485,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9570154095701541
+    },
+    "winogrande": {
+     "n": 1235,
+     "rank_acc": 0.5595141700404859,
+     "gen_exact": 0.5085020242914979,
+     "gen_nearest": 0.5692307692307692,
+     "valid_rate": 0.8728744939271255,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.7133603238866397
+    },
+    "wsc": {
+     "n": 72,
+     "rank_acc": 0.625,
+     "gen_exact": 0.5972222222222222,
+     "gen_nearest": 0.5972222222222222,
+     "valid_rate": 0.9722222222222222,
+     "empty_rate": 0.0,
+     "repeat_rate": 0.0,
+     "no_eos_rate": 0.0,
+     "agree_rate": 0.9444444444444444
+    }
+   },
+   "average": {
+    "rank_acc": 0.7604586601354314,
+    "gen_exact": 0.6527146388918016,
+    "gen_nearest": 0.7248014838374205,
+    "valid_rate": 0.8412050529958719,
+    "empty_rate": 3.571428571428572e-05,
+    "repeat_rate": 0.0,
+    "no_eos_rate": 0.0,
+    "agree_rate": 0.8120414500615739
+   }
+  }
+ }
+}

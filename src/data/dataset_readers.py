@@ -503,7 +503,7 @@ class StoryClozeReader(DatasetReader):
             huggingFace_data = load_dataset(
                 *self.dataset_stash,
                 split=load_split,
-                data_dir="",
+                data_dir="/workspace/data/story_cloze",
             )
 
             orig_data = []

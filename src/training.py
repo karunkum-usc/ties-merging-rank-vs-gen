@@ -2,7 +2,7 @@ import sys, os
 
 print(f"Current working directory: {os.getcwd()}")
 sys.path.insert(0, os.getcwd())
-os.environ["HF_HOME"] = os.path.join("/nas-hdd/prateek/.cache/huggingface/")
+os.environ.setdefault("HF_HOME", "/workspace/hf")  # was hard-coded to the authors server (/nas-hdd/...)
 
 
 import torch
@@ -105,6 +105,9 @@ def evaluate_checkpoint(
     if len(splits_toEvaluate) > 1:
         fields_toIterateOver.append("split")
         fields_toUpdate["split"] = splits_toEvaluate
+    elif len(splits_toEvaluate) == 1:
+        # Fix: training config has split=None, which otherwise overwrites the eval default
+        fields_toUpdate["split"] = splits_toEvaluate[0]
 
     if len(splits_toEvaluate) == 0:
         raise ValueError("No splits to evaluate")

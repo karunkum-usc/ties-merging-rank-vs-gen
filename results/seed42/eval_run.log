@@ -1,0 +1,297 @@
+/workspace/ties-env/lib/python3.9/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/ties-env/lib/python3.9/site-packages/pydantic/_internal/_generate_schema.py:2274: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/ties-env/lib/python3.9/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Current working directory: /workspace/ties-merging
+Current working directory: /workspace/ties-merging
+06:20:45 Device cuda; tasks ['paws', 'qasc', 'quartz', 'story_cloze', 'wiki_qa', 'winogrande', 'wsc']; methods ['finetuned', 'pretrained', 'average', 'task_arithmetic', 'ties']
+06:20:45 [finetuned] test split
+06:21:24     paws         rank 0.940  gen 0.940  valid 1.000
+06:21:38     qasc         rank 0.978  gen 0.978  valid 0.997
+06:21:49     quartz       rank 0.815  gen 0.810  valid 0.992
+/workspace/ties-env/lib/python3.9/site-packages/datasets/load.py:1461: FutureWarning: The repository for story_cloze contains custom code which must be executed to correctly load the dataset. You can inspect the repository content at https://hf.co/datasets/story_cloze
+You can avoid this message in future by passing the argument `trust_remote_code=True`.
+Passing `trust_remote_code=True` will be mandatory to load this dataset from the next major release of `datasets`.
+  warnings.warn(
+06:22:17     story_cloze  rank 0.762  gen 0.759  valid 0.997
+06:22:48     wiki_qa      rank 0.954  gen 0.954  valid 1.000
+06:22:59     winogrande   rank 0.614  gen 0.613  valid 0.999
+06:23:02     wsc          rank 0.569  gen 0.569  valid 1.000
+06:23:02 [pretrained] test split
+06:27:35     paws         rank 0.500  gen 0.000  valid 0.000
+06:28:07     qasc         rank 0.358  gen 0.000  valid 0.000
+06:28:10     quartz       rank 0.531  gen 0.000  valid 0.000
+06:29:14     story_cloze  rank 0.481  gen 0.000  valid 0.000
+06:30:42     wiki_qa      rank 0.762  gen 0.000  valid 0.000
+06:31:23     winogrande   rank 0.503  gen 0.000  valid 0.000
+06:31:26     wsc          rank 0.583  gen 0.000  valid 0.000
+06:31:26 Loading the 7 fine-tuned models and building task vectors
+06:31:51 [average] test split
+06:32:44     paws         rank 0.656  gen 0.179  valid 0.264
+06:32:51     qasc         rank 0.804  gen 0.666  valid 0.787
+06:32:55     quartz       rank 0.603  gen 0.438  valid 0.714
+06:33:22     story_cloze  rank 0.479  gen 0.262  valid 0.517
+06:34:52     wiki_qa      rank 0.941  gen 0.123  valid 0.125
+06:35:10     winogrande   rank 0.505  gen 0.329  valid 0.665
+06:35:10     wsc          rank 0.486  gen 0.486  valid 1.000
+06:35:10 [task_arithmetic] validation, lambda 0.1
+06:36:36     paws         rank 0.605  gen 0.004  valid 0.004
+06:36:37     qasc         rank 0.625  gen 0.406  valid 0.438
+06:36:42     quartz       rank 0.581  gen 0.393  valid 0.680
+06:36:43     story_cloze  rank 0.406  gen 0.031  valid 0.188
+06:37:32     wiki_qa      rank 0.937  gen 0.012  valid 0.012
+06:37:32     winogrande   rank 0.375  gen 0.125  valid 0.406
+06:37:33     wsc          rank 0.594  gen 0.156  valid 0.438
+06:37:33 [task_arithmetic] validation, lambda 0.2
+06:38:14     paws         rank 0.692  gen 0.603  valid 0.867
+06:38:14     qasc         rank 0.938  gen 0.750  valid 0.812
+06:38:16     quartz       rank 0.664  gen 0.531  valid 0.810
+06:38:17     story_cloze  rank 0.500  gen 0.281  valid 0.688
+06:38:41     wiki_qa      rank 0.943  gen 0.635  valid 0.646
+06:38:41     winogrande   rank 0.250  gen 0.250  valid 0.938
+06:38:41     wsc          rank 0.375  gen 0.375  valid 1.000
+06:38:41 [task_arithmetic] validation, lambda 0.3
+06:39:07     paws         rank 0.704  gen 0.699  valid 0.989
+06:39:08     qasc         rank 0.938  gen 0.844  valid 0.875
+06:39:09     quartz       rank 0.719  gen 0.620  valid 0.839
+06:39:10     story_cloze  rank 0.656  gen 0.625  valid 0.969
+06:39:21     wiki_qa      rank 0.945  gen 0.907  valid 0.951
+06:39:22     winogrande   rank 0.438  gen 0.375  valid 0.969
+06:39:22     wsc          rank 0.375  gen 0.375  valid 1.000
+06:39:22 [task_arithmetic] validation, lambda 0.4
+06:39:45     paws         rank 0.693  gen 0.693  valid 0.999
+06:39:46     qasc         rank 0.875  gen 0.781  valid 0.812
+06:39:47     quartz       rank 0.745  gen 0.393  valid 0.513
+06:39:48     story_cloze  rank 0.625  gen 0.500  valid 0.750
+06:39:55     wiki_qa      rank 0.944  gen 0.943  valid 0.999
+06:39:55     winogrande   rank 0.500  gen 0.500  valid 0.938
+06:39:55     wsc          rank 0.562  gen 0.531  valid 1.000
+06:39:55 [task_arithmetic] validation, lambda 0.5
+06:40:19     paws         rank 0.690  gen 0.690  valid 1.000
+06:40:19     qasc         rank 0.844  gen 0.562  valid 0.562
+06:40:21     quartz       rank 0.732  gen 0.128  valid 0.156
+06:40:21     story_cloze  rank 0.625  gen 0.188  valid 0.250
+06:40:29     wiki_qa      rank 0.943  gen 0.943  valid 1.000
+06:40:29     winogrande   rank 0.562  gen 0.469  valid 0.844
+06:40:29     wsc          rank 0.594  gen 0.562  valid 1.000
+06:40:29 [task_arithmetic] validation, lambda 0.6
+06:40:52     paws         rank 0.674  gen 0.674  valid 1.000
+06:40:52     qasc         rank 0.781  gen 0.219  valid 0.219
+06:40:54     quartz       rank 0.727  gen 0.042  valid 0.047
+06:40:54     story_cloze  rank 0.531  gen 0.094  valid 0.094
+06:41:02     wiki_qa      rank 0.942  gen 0.942  valid 1.000
+06:41:02     winogrande   rank 0.531  gen 0.250  valid 0.406
+06:41:02     wsc          rank 0.656  gen 0.656  valid 1.000
+06:41:02 [task_arithmetic] validation, lambda 0.7
+06:41:25     paws         rank 0.652  gen 0.652  valid 1.000
+06:41:25     qasc         rank 0.594  gen 0.031  valid 0.031
+06:41:26     quartz       rank 0.693  gen 0.003  valid 0.003
+06:41:27     story_cloze  rank 0.594  gen 0.031  valid 0.031
+06:41:34     wiki_qa      rank 0.936  gen 0.936  valid 1.000
+06:41:34     winogrande   rank 0.500  gen 0.156  valid 0.188
+06:41:34     wsc          rank 0.656  gen 0.656  valid 1.000
+06:41:34 [task_arithmetic] validation, lambda 0.8
+06:41:58     paws         rank 0.629  gen 0.629  valid 1.000
+06:41:58     qasc         rank 0.469  gen 0.000  valid 0.000
+06:41:59     quartz       rank 0.651  gen 0.000  valid 0.000
+06:41:59     story_cloze  rank 0.594  gen 0.000  valid 0.000
+06:42:07     wiki_qa      rank 0.932  gen 0.932  valid 1.000
+06:42:07     winogrande   rank 0.469  gen 0.000  valid 0.000
+06:42:07     wsc          rank 0.594  gen 0.594  valid 1.000
+06:42:07 [task_arithmetic] validation, lambda 0.9
+06:42:30     paws         rank 0.602  gen 0.602  valid 1.000
+06:42:31     qasc         rank 0.375  gen 0.000  valid 0.000
+06:42:32     quartz       rank 0.620  gen 0.000  valid 0.000
+06:42:32     story_cloze  rank 0.688  gen 0.000  valid 0.000
+06:42:39     wiki_qa      rank 0.927  gen 0.927  valid 1.000
+06:42:40     winogrande   rank 0.500  gen 0.000  valid 0.000
+06:42:40     wsc          rank 0.625  gen 0.625  valid 1.000
+06:42:40 [task_arithmetic] validation, lambda 1.0
+06:43:03     paws         rank 0.576  gen 0.576  valid 1.000
+06:43:03     qasc         rank 0.312  gen 0.000  valid 0.000
+06:43:04     quartz       rank 0.604  gen 0.000  valid 0.000
+06:43:05     story_cloze  rank 0.750  gen 0.000  valid 0.000
+06:43:12     wiki_qa      rank 0.919  gen 0.919  valid 1.000
+06:43:12     winogrande   rank 0.406  gen 0.000  valid 0.000
+06:43:12     wsc          rank 0.656  gen 0.656  valid 1.000
+06:43:12 [task_arithmetic] best lambda: 0.5 by rank classification, 0.3 by generation
+06:43:12 [task_arithmetic] test split, lambda 0.5
+06:43:36     paws         rank 0.705  gen 0.705  valid 1.000
+06:43:42     qasc         rank 0.827  gen 0.567  valid 0.622
+06:43:45     quartz       rank 0.679  gen 0.120  valid 0.149
+06:44:01     story_cloze  rank 0.691  gen 0.207  valid 0.270
+06:44:18     wiki_qa      rank 0.940  gen 0.940  valid 1.000
+06:44:24     winogrande   rank 0.551  gen 0.431  valid 0.772
+06:44:24     wsc          rank 0.597  gen 0.611  valid 1.000
+06:44:24 [task_arithmetic] test split, lambda 0.3
+06:44:52     paws         rank 0.715  gen 0.708  valid 0.989
+06:44:58     qasc         rank 0.916  gen 0.846  valid 0.900
+06:45:02     quartz       rank 0.681  gen 0.564  valid 0.811
+06:45:22     story_cloze  rank 0.653  gen 0.628  valid 0.945
+06:45:47     wiki_qa      rank 0.941  gen 0.901  valid 0.947
+06:45:53     winogrande   rank 0.515  gen 0.493  valid 0.945
+06:45:54     wsc          rank 0.472  gen 0.472  valid 1.000
+06:46:50 [ties] validation, lambda 0.8
+06:48:08     paws         rank 0.684  gen 0.556  valid 0.782
+06:48:08     qasc         rank 0.844  gen 0.719  valid 0.812
+06:48:11     quartz       rank 0.708  gen 0.539  valid 0.750
+06:48:12     story_cloze  rank 0.344  gen 0.250  valid 0.562
+06:48:41     wiki_qa      rank 0.911  gen 0.677  valid 0.709
+06:48:41     winogrande   rank 0.469  gen 0.375  valid 0.844
+06:48:42     wsc          rank 0.469  gen 0.438  valid 0.938
+06:48:42 [ties] validation, lambda 0.9
+06:49:40     paws         rank 0.704  gen 0.648  valid 0.903
+06:49:40     qasc         rank 0.844  gen 0.750  valid 0.844
+06:49:43     quartz       rank 0.701  gen 0.536  valid 0.732
+06:49:43     story_cloze  rank 0.438  gen 0.375  valid 0.719
+06:50:10     wiki_qa      rank 0.907  gen 0.759  valid 0.807
+06:50:10     winogrande   rank 0.500  gen 0.500  valid 0.969
+06:50:10     wsc          rank 0.469  gen 0.469  valid 1.000
+06:50:10 [ties] validation, lambda 1.0
+06:50:53     paws         rank 0.727  gen 0.705  valid 0.959
+06:50:54     qasc         rank 0.875  gen 0.812  valid 0.875
+06:50:56     quartz       rank 0.719  gen 0.523  valid 0.695
+06:50:57     story_cloze  rank 0.531  gen 0.438  valid 0.750
+06:51:19     wiki_qa      rank 0.907  gen 0.822  valid 0.881
+06:51:19     winogrande   rank 0.531  gen 0.531  valid 1.000
+06:51:19     wsc          rank 0.438  gen 0.438  valid 1.000
+06:51:19 [ties] validation, lambda 1.1
+06:51:51     paws         rank 0.746  gen 0.736  valid 0.980
+06:51:52     qasc         rank 0.875  gen 0.812  valid 0.875
+06:51:54     quartz       rank 0.727  gen 0.471  valid 0.622
+06:51:55     story_cloze  rank 0.531  gen 0.469  valid 0.812
+06:52:12     wiki_qa      rank 0.904  gen 0.857  valid 0.930
+06:52:13     winogrande   rank 0.594  gen 0.594  valid 1.000
+06:52:13     wsc          rank 0.406  gen 0.406  valid 1.000
+06:52:13 [ties] validation, lambda 1.2
+06:52:40     paws         rank 0.766  gen 0.762  valid 0.992
+06:52:40     qasc         rank 0.906  gen 0.812  valid 0.844
+06:52:43     quartz       rank 0.729  gen 0.383  valid 0.510
+06:52:43     story_cloze  rank 0.594  gen 0.469  valid 0.812
+06:52:58     wiki_qa      rank 0.905  gen 0.876  valid 0.956
+06:52:58     winogrande   rank 0.656  gen 0.656  valid 1.000
+06:52:58     wsc          rank 0.406  gen 0.406  valid 1.000
+06:52:58 [ties] validation, lambda 1.3
+06:53:24     paws         rank 0.780  gen 0.777  valid 0.996
+06:53:24     qasc         rank 0.906  gen 0.812  valid 0.844
+06:53:26     quartz       rank 0.734  gen 0.336  valid 0.448
+06:53:27     story_cloze  rank 0.625  gen 0.500  valid 0.812
+06:53:38     wiki_qa      rank 0.905  gen 0.890  valid 0.974
+06:53:38     winogrande   rank 0.656  gen 0.656  valid 1.000
+06:53:38     wsc          rank 0.438  gen 0.438  valid 1.000
+06:53:38 [ties] validation, lambda 1.4
+06:54:03     paws         rank 0.789  gen 0.790  valid 0.998
+06:54:03     qasc         rank 0.906  gen 0.812  valid 0.844
+06:54:05     quartz       rank 0.737  gen 0.281  valid 0.370
+06:54:06     story_cloze  rank 0.688  gen 0.438  valid 0.594
+06:54:15     wiki_qa      rank 0.905  gen 0.898  valid 0.988
+06:54:15     winogrande   rank 0.688  gen 0.688  valid 1.000
+06:54:15     wsc          rank 0.406  gen 0.406  valid 1.000
+06:54:15 [ties] validation, lambda 1.5
+06:54:39     paws         rank 0.799  gen 0.799  valid 0.999
+06:54:39     qasc         rank 0.875  gen 0.812  valid 0.844
+06:54:41     quartz       rank 0.732  gen 0.216  valid 0.286
+06:54:41     story_cloze  rank 0.656  gen 0.406  valid 0.562
+06:54:49     wiki_qa      rank 0.905  gen 0.902  valid 0.996
+06:54:50     winogrande   rank 0.688  gen 0.688  valid 1.000
+06:54:50     wsc          rank 0.344  gen 0.344  valid 1.000
+06:54:50 [ties] validation, lambda 1.6
+06:55:13     paws         rank 0.804  gen 0.804  valid 1.000
+06:55:13     qasc         rank 0.906  gen 0.781  valid 0.812
+06:55:15     quartz       rank 0.734  gen 0.174  valid 0.227
+06:55:16     story_cloze  rank 0.719  gen 0.375  valid 0.469
+06:55:24     wiki_qa      rank 0.906  gen 0.905  valid 0.997
+06:55:24     winogrande   rank 0.656  gen 0.656  valid 1.000
+06:55:24     wsc          rank 0.375  gen 0.375  valid 1.000
+06:55:24 [ties] validation, lambda 1.7
+06:55:47     paws         rank 0.806  gen 0.807  valid 1.000
+06:55:48     qasc         rank 0.906  gen 0.719  valid 0.719
+06:55:49     quartz       rank 0.742  gen 0.138  valid 0.172
+06:55:50     story_cloze  rank 0.719  gen 0.344  valid 0.406
+06:55:58     wiki_qa      rank 0.905  gen 0.905  valid 0.999
+06:55:58     winogrande   rank 0.656  gen 0.656  valid 1.000
+06:55:58     wsc          rank 0.375  gen 0.375  valid 1.000
+06:55:58 [ties] validation, lambda 1.8
+06:56:21     paws         rank 0.804  gen 0.805  valid 1.000
+06:56:21     qasc         rank 0.906  gen 0.625  valid 0.625
+06:56:23     quartz       rank 0.755  gen 0.091  valid 0.115
+06:56:23     story_cloze  rank 0.719  gen 0.250  valid 0.281
+06:56:31     wiki_qa      rank 0.903  gen 0.903  valid 1.000
+06:56:31     winogrande   rank 0.625  gen 0.594  valid 0.969
+06:56:31     wsc          rank 0.406  gen 0.406  valid 1.000
+06:56:31 [ties] validation, lambda 1.9
+06:56:55     paws         rank 0.801  gen 0.801  valid 1.000
+06:56:55     qasc         rank 0.875  gen 0.531  valid 0.531
+06:56:57     quartz       rank 0.745  gen 0.047  valid 0.057
+06:56:57     story_cloze  rank 0.719  gen 0.188  valid 0.250
+06:57:05     wiki_qa      rank 0.899  gen 0.899  valid 1.000
+06:57:05     winogrande   rank 0.625  gen 0.594  valid 0.938
+06:57:05     wsc          rank 0.406  gen 0.406  valid 1.000
+06:57:05 [ties] validation, lambda 2.0
+06:57:29     paws         rank 0.797  gen 0.796  valid 1.000
+06:57:30     qasc         rank 0.812  gen 0.406  valid 0.406
+06:57:31     quartz       rank 0.740  gen 0.021  valid 0.029
+06:57:31     story_cloze  rank 0.719  gen 0.188  valid 0.219
+06:57:39     wiki_qa      rank 0.897  gen 0.897  valid 1.000
+06:57:39     winogrande   rank 0.625  gen 0.531  valid 0.875
+06:57:39     wsc          rank 0.406  gen 0.406  valid 1.000
+06:57:39 [ties] validation, lambda 2.1
+06:58:03     paws         rank 0.791  gen 0.791  valid 1.000
+06:58:03     qasc         rank 0.688  gen 0.281  valid 0.281
+06:58:05     quartz       rank 0.732  gen 0.013  valid 0.018
+06:58:05     story_cloze  rank 0.656  gen 0.188  valid 0.188
+06:58:14     wiki_qa      rank 0.890  gen 0.891  valid 1.000
+06:58:14     winogrande   rank 0.625  gen 0.531  valid 0.875
+06:58:14     wsc          rank 0.406  gen 0.406  valid 1.000
+06:58:14 [ties] validation, lambda 2.2
+06:58:38     paws         rank 0.784  gen 0.783  valid 0.999
+06:58:38     qasc         rank 0.688  gen 0.219  valid 0.219
+06:58:40     quartz       rank 0.711  gen 0.016  valid 0.016
+06:58:40     story_cloze  rank 0.656  gen 0.156  valid 0.156
+06:58:48     wiki_qa      rank 0.884  gen 0.884  valid 1.000
+06:58:48     winogrande   rank 0.625  gen 0.531  valid 0.875
+06:58:48     wsc          rank 0.438  gen 0.438  valid 1.000
+06:58:48 [ties] validation, lambda 2.3
+06:59:12     paws         rank 0.771  gen 0.770  valid 0.999
+06:59:12     qasc         rank 0.688  gen 0.188  valid 0.188
+06:59:14     quartz       rank 0.711  gen 0.010  valid 0.010
+06:59:14     story_cloze  rank 0.656  gen 0.125  valid 0.125
+06:59:22     wiki_qa      rank 0.877  gen 0.877  valid 1.000
+06:59:22     winogrande   rank 0.625  gen 0.500  valid 0.812
+06:59:22     wsc          rank 0.469  gen 0.469  valid 1.000
+06:59:22 [ties] validation, lambda 2.4
+06:59:46     paws         rank 0.762  gen 0.759  valid 0.997
+06:59:47     qasc         rank 0.688  gen 0.156  valid 0.156
+06:59:48     quartz       rank 0.706  gen 0.000  valid 0.000
+06:59:48     story_cloze  rank 0.656  gen 0.125  valid 0.125
+06:59:56     wiki_qa      rank 0.868  gen 0.867  valid 0.999
+06:59:56     winogrande   rank 0.625  gen 0.438  valid 0.719
+06:59:56     wsc          rank 0.469  gen 0.469  valid 1.000
+06:59:56 [ties] validation, lambda 2.5
+07:00:21     paws         rank 0.749  gen 0.744  valid 0.994
+07:00:21     qasc         rank 0.688  gen 0.062  valid 0.062
+07:00:22     quartz       rank 0.714  gen 0.000  valid 0.000
+07:00:22     story_cloze  rank 0.656  gen 0.062  valid 0.062
+07:00:33     wiki_qa      rank 0.859  gen 0.855  valid 0.997
+07:00:33     winogrande   rank 0.625  gen 0.438  valid 0.656
+07:00:33     wsc          rank 0.531  gen 0.531  valid 1.000
+07:00:33 [ties] best lambda: 1.8 by rank classification, 1.3 by generation
+07:00:33 [ties] test split, lambda 1.8
+07:00:57     paws         rank 0.816  gen 0.816  valid 1.000
+07:01:03     qasc         rank 0.832  gen 0.622  valid 0.682
+07:01:06     quartz       rank 0.688  gen 0.069  valid 0.085
+07:01:25     story_cloze  rank 0.715  gen 0.229  valid 0.322
+07:01:43     wiki_qa      rank 0.898  gen 0.897  valid 0.999
+07:01:49     winogrande   rank 0.595  gen 0.586  valid 0.982
+07:01:49     wsc          rank 0.500  gen 0.500  valid 1.000
+07:01:49 [ties] test split, lambda 1.3
+07:02:16     paws         rank 0.788  gen 0.787  valid 0.995
+07:02:22     qasc         rank 0.906  gen 0.828  valid 0.898
+07:02:26     quartz       rank 0.679  gen 0.319  valid 0.434
+07:02:46     story_cloze  rank 0.684  gen 0.500  valid 0.726
+07:03:13     wiki_qa      rank 0.897  gen 0.879  valid 0.974
+07:03:19     winogrande   rank 0.594  gen 0.591  valid 0.994
+07:03:19     wsc          rank 0.444  gen 0.444  valid 1.000
+07:03:19 Done. Summary: /workspace/results/h5/summary.md

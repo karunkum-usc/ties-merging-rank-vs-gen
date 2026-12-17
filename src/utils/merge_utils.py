@@ -25,7 +25,7 @@ BASIC_INFORMATION = {
     "t5-base": {
         "base_model": "t5-base",
         "dump_dir": f"",
-        "load_dir": f"",
+        "load_dir": f"/workspace/checkpoints/t5base_ft",  # was empty in the authors repo; our 7 fine-tuned models
     },
     "t5-large": {
         "base_model": "t5-large",

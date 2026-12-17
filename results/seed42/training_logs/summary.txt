@@ -1,0 +1,16 @@
+=== Run started 2026-12-15 10:11 UTC  tasks: wsc quartz qasc story_cloze wiki_qa winogrande paws  updates/task: 1000 ===
+[wsc] started 10:11 UTC
+[wsc] done in 77 min: best validation accuracy 0.656 at update 100 (6 evaluations)
+[quartz] started 11:29 UTC
+[quartz] done in 128 min: best validation accuracy 0.833 at update 1000 (10 evaluations)
+[qasc] started 13:37 UTC
+[qasc] done in 72 min: best validation accuracy 1.000 at update 100 (6 evaluations)
+[story_cloze] started 14:50 UTC
+[story_cloze] done in 71 min: best validation accuracy 0.781 at update 100 (6 evaluations)
+[wiki_qa] started 16:01 UTC
+[wiki_qa] done in 124 min: best validation accuracy 0.957 at update 800 (10 evaluations)
+[winogrande] started 18:05 UTC
+[winogrande] done in 114 min: best validation accuracy 0.719 at update 1000 (10 evaluations)
+[paws] started 20:00 UTC
+[paws] done in 122 min: best validation accuracy 0.941 at update 700 (10 evaluations)
+=== Run finished 2026-12-15 22:03 UTC ===
